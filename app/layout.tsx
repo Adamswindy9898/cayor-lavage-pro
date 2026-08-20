@@ -8,7 +8,7 @@ import WhatsAppButton from '@/components/WhatsAppButton'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'GAYE LAVAGE — Lavage Auto Mobile à Domicile | Thiès & Dakar',
+  title: 'CAYOR LAVAGE PRO — Lavage Auto Mobile à Domicile | Thiès & Dakar',
   description: 'Lavage auto mobile professionnel à domicile à Thiès et Dakar. Nous venons chez vous avec tout le matériel. Réservez en ligne ou via WhatsApp.',
 }
 
